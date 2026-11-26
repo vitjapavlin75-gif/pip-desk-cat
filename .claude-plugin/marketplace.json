@@ -1,0 +1,11 @@
+{
+  "name": "pip-desk-pet",
+  "owner": { "name": "vitjapavlin75-gif" },
+  "plugins": [
+    {
+      "name": "pip",
+      "source": "./",
+      "description": "A desk cat for Claude Code on macOS: tells you when chats finish and lets you answer Claude's questions from the cat."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "pip",
+  "version": "0.3.0",
+  "description": "A desk cat for Claude Code on macOS. It tells you when a chat finishes, and you can answer Claude's questions and permission prompts right under the cat, without leaving your video.",
+  "keywords": ["notifications", "desk pet", "macos", "productivity"]
+}
